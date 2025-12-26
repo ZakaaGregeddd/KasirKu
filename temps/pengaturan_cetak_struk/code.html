@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pengaturan Cetak Struk</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#2b8cee",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+              "card-light": "#ffffff",
+              "card-dark": "#1e2732",
+              "text-primary-light": "#111418",
+              "text-primary-dark": "#ffffff",
+              "text-secondary-light": "#617589",
+              "text-secondary-dark": "#9ba8b8",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "2xl": "1rem",
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+<style>
+        /* Custom scrollbar hide for cleaner mobile look */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased text-text-primary-light dark:text-text-primary-dark transition-colors duration-200">
+<div class="relative flex h-full min-h-screen w-full flex-col max-w-md mx-auto bg-background-light dark:bg-background-dark overflow-x-hidden shadow-2xl">
+<!-- TopAppBar -->
+<div class="sticky top-0 z-20 flex items-center bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm p-4 border-b border-gray-200 dark:border-gray-800 justify-between">
+<button class="flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-text-primary-light dark:text-text-primary-dark" style="font-size: 24px;">arrow_back</span>
+</button>
+<h2 class="text-text-primary-light dark:text-text-primary-dark text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-10">Pengaturan Cetak Struk</h2>
+</div>
+<div class="flex-1 flex flex-col gap-6 p-4 pb-24">
+<!-- Connection Section -->
+<section class="flex flex-col gap-3">
+<h3 class="text-text-primary-light dark:text-text-primary-dark text-base font-bold px-1">Koneksi Printer</h3>
+<!-- Segmented Buttons -->
+<div class="flex h-12 w-full items-center justify-center rounded-xl bg-gray-200 dark:bg-gray-800 p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-card-dark has-[:checked]:shadow-sm has-[:checked]:text-primary text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium transition-all duration-200">
+<span class="truncate flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">bluetooth</span> Bluetooth
+                        </span>
+<input checked="" class="invisible w-0" name="connection_type" type="radio" value="Bluetooth"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-card-dark has-[:checked]:shadow-sm has-[:checked]:text-primary text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium transition-all duration-200">
+<span class="truncate flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">usb</span> Kabel
+                        </span>
+<input class="invisible w-0" name="connection_type" type="radio" value="Kabel"/>
+</label>
+</div>
+<!-- Printer List Card -->
+<div class="bg-card-light dark:bg-card-dark rounded-xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800">
+<!-- Active Printer -->
+<div class="flex items-center gap-4 px-4 py-4 justify-between border-b border-gray-100 dark:border-gray-800 bg-primary/5">
+<div class="flex items-center gap-3">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-10">
+<span class="material-symbols-outlined">print</span>
+</div>
+<div class="flex flex-col">
+<p class="text-text-primary-light dark:text-text-primary-dark text-sm font-semibold leading-tight">EP-5802AI</p>
+<p class="text-primary text-xs font-medium mt-0.5">Terhubung</p>
+</div>
+</div>
+<div class="shrink-0">
+<div class="flex size-7 items-center justify-center">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+</div>
+</div>
+</div>
+<!-- Scan More -->
+<button class="w-full flex items-center justify-center gap-2 p-3 text-sm font-medium text-text-secondary-light dark:text-text-secondary-dark hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined text-[18px]">refresh</span> Pindai Perangkat
+                    </button>
+</div>
+</section>
+<!-- Receipt Preview Section -->
+<section class="flex flex-col gap-3">
+<h3 class="text-text-primary-light dark:text-text-primary-dark text-base font-bold px-1">Tampilan Struk</h3>
+<!-- Preview Card -->
+<div class="flex items-stretch justify-between gap-4 rounded-xl bg-card-light dark:bg-card-dark p-4 shadow-sm border border-gray-100 dark:border-gray-800">
+<div class="flex flex-col justify-between gap-2 flex-1">
+<div class="flex flex-col gap-1">
+<p class="text-text-primary-light dark:text-text-primary-dark text-base font-bold leading-tight">Preview Layout</p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-xs font-normal leading-normal">Tampilan struk saat dicetak</p>
+</div>
+<button class="flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-8 px-4 bg-gray-100 dark:bg-gray-800 text-text-primary-light dark:text-text-primary-dark hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors text-xs font-medium w-fit">
+                            Lihat Full
+                        </button>
+</div>
+<div class="w-24 bg-center bg-no-repeat bg-cover rounded-lg shadow-inner bg-gray-50" data-alt="Abstract representation of a printed receipt layout" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCfStrM9ZHO-gZ9F5f7lfnzlqBJRc5GE6Sz5lhjbQS2BY7wr210HGYdLS896AaYyrv-FXZJz15fc1o6aWyHZgZHQ28fc21YOclMzRvzAQzxxRfGOeAXl4eqoKe5sr36hpndHutBJeSIPIYOukU_RXjUBBtPQwVRHaZ_RzGzndiUue_Bf9WHC4Ke-BEb47wqR9V_8SOCB9qG_wH3K2-KuM4Q--MrHnN5sE70Sj4Y-M79u7FbDnqM_uY6ryG95yisi5XnZNqbiuITNI8");'>
+<div class="w-full h-full bg-black/10 backdrop-blur-[1px] rounded-lg"></div>
+</div>
+</div>
+<!-- Customization Options -->
+<div class="bg-card-light dark:bg-card-dark rounded-xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800">
+<!-- Toggle: Logo -->
+<div class="flex items-center justify-between p-4 border-b border-gray-100 dark:border-gray-800">
+<div class="flex flex-col">
+<span class="text-sm font-medium text-text-primary-light dark:text-text-primary-dark">Tampilkan Logo Toko</span>
+<span class="text-xs text-text-secondary-light dark:text-text-secondary-dark">Logo akan dicetak di header</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-200 dark:bg-gray-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<!-- Toggle: Address -->
+<div class="flex items-center justify-between p-4 border-b border-gray-100 dark:border-gray-800">
+<div class="flex flex-col">
+<span class="text-sm font-medium text-text-primary-light dark:text-text-primary-dark">Tampilkan Alamat</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-200 dark:bg-gray-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<!-- Paper Size -->
+<div class="flex items-center justify-between p-4 border-b border-gray-100 dark:border-gray-800">
+<span class="text-sm font-medium text-text-primary-light dark:text-text-primary-dark">Ukuran Kertas</span>
+<div class="flex bg-gray-100 dark:bg-gray-800 rounded-lg p-0.5">
+<button class="px-3 py-1 rounded-md bg-white dark:bg-card-dark shadow-sm text-xs font-bold text-primary">58mm</button>
+<button class="px-3 py-1 rounded-md text-xs font-medium text-text-secondary-light dark:text-text-secondary-dark">80mm</button>
+</div>
+</div>
+<!-- Input: Footer Message -->
+<div class="p-4">
+<label class="block mb-2 text-sm font-medium text-text-primary-light dark:text-text-primary-dark">Pesan Footer</label>
+<div class="relative">
+<input class="bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 text-text-primary-light dark:text-text-primary-dark text-sm rounded-lg focus:ring-primary focus:border-primary block w-full p-2.5" placeholder="Terima kasih telah berbelanja..." type="text" value="Terima kasih, datang kembali!"/>
+<div class="absolute inset-y-0 right-0 flex items-center pr-3 pointer-events-none">
+<span class="material-symbols-outlined text-gray-400 text-sm">edit</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Sticky Bottom Actions -->
+<div class="sticky bottom-0 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md p-4 border-t border-gray-200 dark:border-gray-800 flex flex-col gap-3">
+<button class="w-full flex items-center justify-center gap-2 bg-primary hover:bg-primary/90 text-white font-bold py-3.5 px-4 rounded-xl transition-all shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined">print</span>
+                Uji Cetak
+            </button>
+<button class="w-full flex items-center justify-center gap-2 bg-transparent border border-gray-300 dark:border-gray-600 hover:bg-gray-50 dark:hover:bg-gray-800 text-text-primary-light dark:text-text-primary-dark font-medium py-3.5 px-4 rounded-xl transition-all">
+<span class="material-symbols-outlined">image</span>
+                Ekspor sebagai Gambar
+            </button>
+</div>
+</div>
+</body></html>

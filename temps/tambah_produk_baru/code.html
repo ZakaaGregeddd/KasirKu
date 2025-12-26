@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tambah Produk Baru</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2b8cee",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hide for cleaner UI */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111418] dark:text-white transition-colors duration-200">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Header -->
+<header class="sticky top-0 z-10 flex items-center justify-between bg-white dark:bg-[#1a2632] px-4 py-3 shadow-sm border-b border-gray-100 dark:border-gray-800">
+<div class="flex items-center gap-2">
+<button class="flex h-10 w-10 items-center justify-center rounded-full text-[#111418] dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined text-[24px]">arrow_back_ios_new</span>
+</button>
+</div>
+<h1 class="flex-1 text-center text-lg font-bold leading-tight tracking-tight text-[#111418] dark:text-white">Tambah Produk</h1>
+<div class="flex items-center gap-2">
+<button class="text-base font-medium text-gray-400 dark:text-gray-500 cursor-not-allowed">Reset</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 flex flex-col gap-6 p-4 pb-24">
+<!-- Image Upload Section -->
+<div class="flex flex-col items-center justify-center gap-3 py-2">
+<div class="group relative flex h-32 w-32 cursor-pointer flex-col items-center justify-center rounded-2xl bg-white dark:bg-[#1a2632] border-2 border-dashed border-[#dbe0e6] dark:border-gray-600 hover:border-primary hover:bg-primary/5 transition-all overflow-hidden" data-alt="Empty product placeholder with camera icon">
+<!-- Placeholder Content -->
+<div class="flex flex-col items-center gap-1 text-[#617589] dark:text-gray-400 group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[32px]">add_a_photo</span>
+<span class="text-xs font-medium">Foto</span>
+</div>
+<!-- Optional Image Preview (Hidden by default, shown if image exists) -->
+<!-- <img src="..." class="absolute inset-0 h-full w-full object-cover" /> -->
+</div>
+<p class="text-center text-sm text-[#617589] dark:text-gray-400">Ketuk untuk tambah foto</p>
+</div>
+<!-- Basic Info Form Group -->
+<div class="flex flex-col gap-4">
+<h3 class="px-1 text-sm font-semibold uppercase tracking-wider text-[#617589] dark:text-gray-400">Informasi Dasar</h3>
+<div class="flex flex-col gap-4 rounded-xl bg-white dark:bg-[#1a2632] p-4 shadow-sm">
+<!-- Product Name -->
+<label class="flex flex-col gap-1.5">
+<span class="text-base font-medium text-[#111418] dark:text-gray-100">Nama Produk</span>
+<input class="form-input h-12 w-full rounded-lg border border-[#dbe0e6] dark:border-gray-600 bg-transparent px-4 text-base text-[#111418] dark:text-white placeholder-[#617589] dark:placeholder-gray-500 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary" placeholder="Contoh: Kopi Susu Gula Aren" type="text"/>
+</label>
+<!-- Price -->
+<label class="flex flex-col gap-1.5">
+<span class="text-base font-medium text-[#111418] dark:text-gray-100">Harga Jual</span>
+<div class="relative">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 text-[#617589] dark:text-gray-400 font-medium">Rp</span>
+<input class="form-input h-12 w-full rounded-lg border border-[#dbe0e6] dark:border-gray-600 bg-transparent pl-12 pr-4 text-base text-[#111418] dark:text-white placeholder-[#617589] dark:placeholder-gray-500 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary" placeholder="0" type="number"/>
+</div>
+</label>
+<!-- Category -->
+<label class="flex flex-col gap-1.5">
+<span class="text-base font-medium text-[#111418] dark:text-gray-100">Kategori</span>
+<div class="relative">
+<select class="form-select h-12 w-full appearance-none rounded-lg border border-[#dbe0e6] dark:border-gray-600 bg-transparent px-4 pr-10 text-base text-[#111418] dark:text-white focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary">
+<option disabled="" selected="" value="">Pilih Kategori</option>
+<option value="makanan">Makanan</option>
+<option value="minuman">Minuman</option>
+<option value="snack">Snack</option>
+<option value="lainnya">Lainnya</option>
+</select>
+<span class="pointer-events-none absolute right-4 top-1/2 flex -translate-y-1/2 text-[#617589] dark:text-gray-400">
+<span class="material-symbols-outlined">expand_more</span>
+</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Inventory Form Group -->
+<div class="flex flex-col gap-4">
+<h3 class="px-1 text-sm font-semibold uppercase tracking-wider text-[#617589] dark:text-gray-400">Inventaris</h3>
+<div class="flex flex-col gap-4 rounded-xl bg-white dark:bg-[#1a2632] p-4 shadow-sm">
+<!-- Barcode / SKU -->
+<label class="flex flex-col gap-1.5">
+<span class="text-base font-medium text-[#111418] dark:text-gray-100">Barcode / SKU</span>
+<div class="flex gap-2">
+<input class="form-input h-12 flex-1 rounded-lg border border-[#dbe0e6] dark:border-gray-600 bg-transparent px-4 text-base text-[#111418] dark:text-white placeholder-[#617589] dark:placeholder-gray-500 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary" placeholder="Scan atau ketik manual" type="text"/>
+<button class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary hover:bg-primary/20 active:bg-primary/30 transition-colors">
+<span class="material-symbols-outlined">qr_code_scanner</span>
+</button>
+</div>
+</label>
+<!-- Stock -->
+<label class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="text-base font-medium text-[#111418] dark:text-gray-100">Stok Awal</span>
+<span class="text-xs text-[#617589] dark:text-gray-400">Optional</span>
+</div>
+<div class="flex h-12 w-full max-w-[160px] items-center rounded-lg border border-[#dbe0e6] dark:border-gray-600 bg-transparent overflow-hidden">
+<button class="flex h-full w-12 items-center justify-center text-[#617589] dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 active:bg-gray-200 transition-colors border-r border-[#dbe0e6] dark:border-gray-600" onclick="this.nextElementSibling.stepDown()">
+<span class="material-symbols-outlined text-[20px]">remove</span>
+</button>
+<input class="form-input h-full w-full flex-1 border-none bg-transparent text-center text-base text-[#111418] dark:text-white focus:ring-0" min="0" placeholder="0" type="number" value="1"/>
+<button class="flex h-full w-12 items-center justify-center text-[#617589] dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 active:bg-gray-200 transition-colors border-l border-[#dbe0e6] dark:border-gray-600" onclick="this.previousElementSibling.stepUp()">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+</div>
+</label>
+</div>
+</div>
+</main>
+<!-- Sticky Bottom Action -->
+<div class="fixed bottom-0 left-0 w-full bg-white dark:bg-[#1a2632] p-4 border-t border-gray-100 dark:border-gray-800 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)]">
+<button class="flex h-12 w-full items-center justify-center gap-2 rounded-xl bg-primary px-6 text-base font-bold text-white shadow-md hover:bg-primary/90 active:scale-[0.98] transition-all">
+<span class="material-symbols-outlined text-[20px]">save</span>
+<span>Simpan Produk</span>
+</button>
+</div>
+</div>
+</body></html>

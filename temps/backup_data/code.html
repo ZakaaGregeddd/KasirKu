@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Backup Data</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2b8cee",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        /* Toggle Switch Checkbox Styling Hack */
+        .toggle-checkbox:checked {
+            right: 0;
+            border-color: #2b8cee;
+        }
+        .toggle-checkbox:checked + .toggle-label {
+            background-color: #2b8cee;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark">
+<!-- Main Container simulating phone viewport -->
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden max-w-md mx-auto bg-white dark:bg-[#101922] shadow-xl group/design-root">
+<!-- Header -->
+<div class="flex items-center bg-white dark:bg-[#101922] p-4 pb-2 justify-between sticky top-0 z-20">
+<div class="flex size-10 shrink-0 items-center justify-center cursor-pointer rounded-full hover:bg-gray-100 dark:hover:bg-gray-800">
+<span class="material-symbols-outlined text-[#111418] dark:text-white">arrow_back_ios_new</span>
+</div>
+<h2 class="text-[#111418] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-10">Backup Data</h2>
+</div>
+<!-- Hero Status Card -->
+<div class="flex flex-col items-center justify-center pt-8 pb-6 px-4 bg-white dark:bg-[#101922]">
+<div class="relative flex items-center justify-center size-28 rounded-full bg-blue-50 dark:bg-blue-900/20 mb-5">
+<span class="material-symbols-outlined text-primary text-[64px]" style="font-variation-settings: 'FILL' 1;">cloud_done</span>
+<div class="absolute bottom-1 right-1 bg-green-500 rounded-full p-1.5 border-[3px] border-white dark:border-[#101922] flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-sm font-bold">check</span>
+</div>
+</div>
+<h2 class="text-[#111418] dark:text-white tracking-light text-[22px] font-bold leading-tight text-center">Data Anda Aman</h2>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal pt-2 text-center px-8">Terakhir disinkronisasi: Hari ini, 10:42 WIB</p>
+</div>
+<!-- Primary Action -->
+<div class="px-5 pb-8 bg-white dark:bg-[#101922]">
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] shadow-lg shadow-blue-500/20 active:scale-[0.98] transition-transform">
+<span class="mr-2 material-symbols-outlined text-2xl">backup</span>
+<span class="truncate">Backup Sekarang</span>
+</button>
+<p class="text-[11px] text-gray-400 dark:text-gray-500 text-center mt-3">Proses ini akan mengunggah salinan database ke Google Drive.</p>
+</div>
+<!-- Divider Block -->
+<div class="h-3 w-full bg-background-light dark:bg-black/20"></div>
+<!-- Google Account Section -->
+<div class="flex flex-col p-5 bg-white dark:bg-[#101922]">
+<h3 class="text-[#111418] dark:text-white text-sm font-bold uppercase tracking-wider text-gray-400 dark:text-gray-500 mb-4">Akun Terhubung</h3>
+<div class="flex items-center gap-4 p-4 rounded-2xl border border-gray-100 dark:border-gray-800 bg-white dark:bg-gray-800/30 shadow-sm">
+<div class="size-12 rounded-full bg-gray-200 overflow-hidden shrink-0 border border-gray-100 dark:border-gray-700" data-alt="User profile avatar showing generic silhouette" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC-mX-XHOsNk2eIPH6KX0VIXLNG7_y6_lY0SRcUEpgiYhAZQf5_aR694knRrxYDBWHDs-o5-C93B0eh7eNoboX4ebn5naz5AMikQdpOc6-iryaHaDPjTddbK4SVY8zK-M2_oMt1ukvmCnxIY1D9bQkJUwScY6HKL60jfE6Ris9iqzCysd89D3fi4CX-4zJLonHv9oJmwyK0s1_9S9-8t_NfuBEahlA45YdBhLPtCb1N21ihOV23JVuBGGciwbdonuVgZVvQbF0VKGw'); background-size: cover;"></div>
+<div class="flex flex-col flex-1 min-w-0">
+<span class="text-[15px] font-semibold text-[#111418] dark:text-white truncate">toko.majujaya@gmail.com</span>
+<div class="flex items-center gap-1 mt-0.5">
+<img alt="Google Drive Logo" class="w-3 h-3 grayscale opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTkJWrw5GEf9267uFYjzpJ002H-trrNacyCkQ64cSpoGvlZHij3fjxc6DIDRFQmZQteHAIcherERuwfsiApyk0w1FcSOgKkqrLUI0IE5HVNdQgL2p0A_MABiswVhgZqw_Bv5yFhdOsDkCAXOg1te2ldbGgtkPq-M08j-oPupwXVec3fB6AVfuAC-PwJa-BE8YoA2dKweBYxpLKRPrOK_2nAwzA8UqDa_Zre4vknh_k26hfJifoHdAXbI3Sm4IR3tsbUJqAk0Bw5gc"/>
+<span class="text-xs text-gray-500 dark:text-gray-400">Google Drive</span>
+</div>
+</div>
+<button class="text-primary text-sm font-semibold px-3 py-1.5 rounded-lg bg-blue-50 dark:bg-blue-900/20 hover:bg-blue-100 dark:hover:bg-blue-900/40 transition-colors">
+                    Kelola
+                </button>
+</div>
+</div>
+<!-- Settings Section -->
+<div class="flex flex-col px-5 pb-2 bg-white dark:bg-[#101922]">
+<h3 class="text-[#111418] dark:text-white text-sm font-bold uppercase tracking-wider text-gray-400 dark:text-gray-500 mb-2">Pengaturan</h3>
+<!-- Toggle Item: Auto Backup -->
+<div class="flex items-center justify-between py-4 border-b border-gray-50 dark:border-gray-800">
+<div class="flex flex-col gap-1">
+<span class="text-[#111418] dark:text-white text-[15px] font-medium">Backup Otomatis</span>
+<span class="text-gray-500 dark:text-gray-400 text-xs">Setiap hari pukul 00:00 WIB</span>
+</div>
+<!-- Custom iOS-style Toggle -->
+<div class="relative inline-block w-12 mr-2 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer border-gray-300 dark:border-gray-600 checked:border-primary transition-all duration-300 left-0 checked:left-6 z-10 top-0.5" id="toggle1" name="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-7 rounded-full bg-gray-200 dark:bg-gray-700 cursor-pointer border border-transparent peer-checked:bg-primary/20" for="toggle1"></label>
+</div>
+</div>
+<!-- Toggle Item: Clean Old History -->
+<div class="flex items-center justify-between py-4">
+<div class="flex flex-col gap-1">
+<span class="text-[#111418] dark:text-white text-[15px] font-medium">Hapus Riwayat Lama</span>
+<span class="text-gray-500 dark:text-gray-400 text-xs">Otomatis hapus &gt; 30 hari</span>
+</div>
+<div class="relative inline-block w-12 mr-2 align-middle select-none transition duration-200 ease-in">
+<input class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer border-gray-300 dark:border-gray-600 checked:border-primary transition-all duration-300 left-0 top-0.5" id="toggle2" name="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-7 rounded-full bg-gray-200 dark:bg-gray-700 cursor-pointer border border-transparent peer-checked:bg-primary/20" for="toggle2"></label>
+</div>
+</div>
+</div>
+<!-- History Section -->
+<div class="flex flex-col px-5 pt-4 pb-12 bg-white dark:bg-[#101922] flex-grow">
+<h3 class="text-[#111418] dark:text-white text-sm font-bold uppercase tracking-wider text-gray-400 dark:text-gray-500 mb-4">Riwayat Terakhir</h3>
+<div class="space-y-4 pl-2 border-l-2 border-gray-100 dark:border-gray-800 ml-2">
+<!-- History Item 1 -->
+<div class="flex items-start gap-4 relative pl-4">
+<!-- Timeline dot -->
+<div class="absolute -left-[9px] top-1 size-4 rounded-full border-2 border-white dark:border-[#101922] bg-green-500 shadow-sm"></div>
+<div class="flex flex-1 flex-col pb-1">
+<div class="flex justify-between items-center mb-0.5">
+<span class="text-[#111418] dark:text-white text-sm font-semibold">Backup Sukses</span>
+<span class="text-xs text-gray-400 font-medium">12 MB</span>
+</div>
+<span class="text-gray-500 dark:text-gray-400 text-xs">Hari ini, 10:42 WIB</span>
+</div>
+</div>
+<!-- History Item 2 -->
+<div class="flex items-start gap-4 relative pl-4 opacity-70">
+<div class="absolute -left-[9px] top-1 size-4 rounded-full border-2 border-white dark:border-[#101922] bg-green-500 shadow-sm"></div>
+<div class="flex flex-1 flex-col pb-1">
+<div class="flex justify-between items-center mb-0.5">
+<span class="text-[#111418] dark:text-white text-sm font-semibold">Backup Sukses</span>
+<span class="text-xs text-gray-400 font-medium">11.8 MB</span>
+</div>
+<span class="text-gray-500 dark:text-gray-400 text-xs">Kemarin, 00:00 WIB</span>
+</div>
+</div>
+<!-- History Item 3 -->
+<div class="flex items-start gap-4 relative pl-4 opacity-50">
+<div class="absolute -left-[9px] top-1 size-4 rounded-full border-2 border-white dark:border-[#101922] bg-green-500 shadow-sm"></div>
+<div class="flex flex-1 flex-col pb-1">
+<div class="flex justify-between items-center mb-0.5">
+<span class="text-[#111418] dark:text-white text-sm font-semibold">Backup Sukses</span>
+<span class="text-xs text-gray-400 font-medium">11.5 MB</span>
+</div>
+<span class="text-gray-500 dark:text-gray-400 text-xs">08 Okt, 00:00 WIB</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body></html>

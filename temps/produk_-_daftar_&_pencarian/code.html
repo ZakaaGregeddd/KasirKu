@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Daftar Produk</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Theme Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2b8cee",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom scrollbar hiding for clean UI */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white antialiased">
+<!-- Mobile Container -->
+<div class="relative mx-auto flex h-screen w-full max-w-md flex-col overflow-hidden bg-background-light shadow-2xl dark:bg-background-dark">
+<!-- Header -->
+<header class="flex shrink-0 items-center justify-between bg-white px-4 py-4 dark:bg-gray-900 sticky top-0 z-20">
+<div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-gray-800">
+<span class="material-symbols-outlined text-slate-900 dark:text-white">menu</span>
+</div>
+<h1 class="text-lg font-bold leading-tight text-slate-900 dark:text-white">Daftar Produk</h1>
+<div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full overflow-hidden border border-slate-200 dark:border-gray-700">
+<img alt="User Profile Avatar" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBG2m0D2KrO_Ounxee3XyvjvgoIdvtxCP1wswi8gSgcuivrxgb02vrYmcs2VK4Is-8FRXlAdSWH50qJLHPEqy8uCPttsKnFY0D1BpfVNUcr5h5jhhw1vuMTfWSD-ixU1Ytp28iq3vEPHZHVd_RjLLRSEvK0hO7XY60Mu1Z5BFITzp78TPfyVXmWPp7pSuMzYN9YBI2MljYDAn1sqr90tJZi4Khl42Gx0ELm3d7xmS40C-ShVEtRlrw3PP0r8Y4vucDqRavvHzj_b08"/>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 overflow-y-auto no-scrollbar pb-24">
+<!-- Search Bar -->
+<div class="sticky top-0 z-10 bg-white/95 px-4 py-2 backdrop-blur-sm dark:bg-gray-900/95">
+<div class="group flex h-12 w-full items-center rounded-2xl bg-slate-100 px-3 ring-1 ring-transparent focus-within:ring-primary dark:bg-gray-800">
+<span class="material-symbols-outlined text-slate-400">search</span>
+<input class="h-full w-full border-none bg-transparent px-3 text-base text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-0 dark:text-white" placeholder="Cari nama atau kode..." type="text"/>
+<button class="flex h-8 w-8 items-center justify-center rounded-lg text-slate-500 hover:text-primary dark:text-slate-400">
+<span class="material-symbols-outlined text-[20px]">barcode_scanner</span>
+</button>
+</div>
+</div>
+<!-- Chips / Filters -->
+<div class="flex w-full gap-2 overflow-x-auto px-4 py-3 no-scrollbar">
+<button class="shrink-0 rounded-full bg-primary px-4 py-2 text-sm font-medium text-white shadow-sm shadow-primary/30">
+                    Semua
+                </button>
+<button class="shrink-0 rounded-full bg-white px-4 py-2 text-sm font-medium text-slate-600 shadow-sm ring-1 ring-slate-200 dark:bg-gray-800 dark:text-slate-300 dark:ring-gray-700">
+                    Makanan
+                </button>
+<button class="shrink-0 rounded-full bg-white px-4 py-2 text-sm font-medium text-slate-600 shadow-sm ring-1 ring-slate-200 dark:bg-gray-800 dark:text-slate-300 dark:ring-gray-700">
+                    Minuman
+                </button>
+<button class="shrink-0 rounded-full bg-white px-4 py-2 text-sm font-medium text-slate-600 shadow-sm ring-1 ring-slate-200 dark:bg-gray-800 dark:text-slate-300 dark:ring-gray-700">
+                    Snack
+                </button>
+<button class="shrink-0 rounded-full bg-white px-4 py-2 text-sm font-medium text-slate-600 shadow-sm ring-1 ring-slate-200 dark:bg-gray-800 dark:text-slate-300 dark:ring-gray-700">
+                    Promo
+                </button>
+</div>
+<!-- Product List -->
+<div class="flex flex-col gap-3 px-4 pt-1">
+<!-- Item 1 -->
+<div class="flex items-center gap-4 rounded-2xl bg-white p-3 shadow-sm transition-all hover:shadow-md dark:bg-gray-800">
+<div class="h-16 w-16 shrink-0 overflow-hidden rounded-xl bg-slate-100" data-alt="Close up of iced coffee with milk and palm sugar">
+<img alt="Kopi Susu Gula Aren" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-Sb8b7xRzqhRoJp-gIAi37J6vU6Pyrkyr2Rgu5jzbFV-hQXdANjrxn_GfErBMQ6EEwc_KNfrkh3XnWo_cliWmjRBQn4lMR3M4SYTtJmhSzr3GxEAzcjHwFJUHDnJKGxwbZqiloiGd7LxtxzqpEgMm6phxYiAX8X8LBtOfoa4eexP2iOagYjPqNQrlBhphU9BNU5wnTkXyM65yVcUjw4p-j-6byDFeO2-QurFTaOrRglRp0urSH2qnoqUOBZ3oG_ydLFWbSuYYe4A"/>
+</div>
+<div class="flex flex-1 flex-col justify-center">
+<p class="line-clamp-1 text-base font-bold text-slate-900 dark:text-white">Kopi Susu Gula Aren</p>
+<p class="text-sm font-medium text-primary">Rp 18.000</p>
+<p class="text-xs text-slate-400">Stok: 45</p>
+</div>
+<button class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-50 text-slate-600 hover:bg-primary/10 hover:text-primary dark:bg-gray-700 dark:text-slate-300">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+</div>
+<!-- Item 2 -->
+<div class="flex items-center gap-4 rounded-2xl bg-white p-3 shadow-sm transition-all hover:shadow-md dark:bg-gray-800">
+<div class="h-16 w-16 shrink-0 overflow-hidden rounded-xl bg-slate-100" data-alt="Plate of special fried rice with egg">
+<img alt="Nasi Goreng Spesial" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_UZhmuYy2PaDmlbzXsmpvZ0a-yVzVDfRG_vZRGwL1d5jZqZetjLHOT6chCL3ccCYfYLVIbd6bx89-M8R854Dx6hwSJ_ctyJ4uxmAX3UMYdsSfSVetQRcTpDMig_stc-UNB0zSDEh6qa4NVwr0_jktCXm3lT-rPKIiPlEcul9RqXpBMHR--nGAavv6dWr7EpvRLoglXCu6Tt_G3cMr3NtPyFzoPG68yybYHolKNuoDHp1FwX5J9orCx_jTHZaTAO_uX8-Tc1tYxJk"/>
+</div>
+<div class="flex flex-1 flex-col justify-center">
+<p class="line-clamp-1 text-base font-bold text-slate-900 dark:text-white">Nasi Goreng Spesial</p>
+<p class="text-sm font-medium text-primary">Rp 25.000</p>
+<p class="text-xs text-slate-400">Stok: 12</p>
+</div>
+<button class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-50 text-slate-600 hover:bg-primary/10 hover:text-primary dark:bg-gray-700 dark:text-slate-300">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+</div>
+<!-- Item 3 -->
+<div class="flex items-center gap-4 rounded-2xl bg-white p-3 shadow-sm transition-all hover:shadow-md dark:bg-gray-800">
+<div class="h-16 w-16 shrink-0 overflow-hidden rounded-xl bg-slate-100" data-alt="Freshly baked croissant with butter">
+<img alt="Croissant Butter" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBp9GPIHyUr9s2Jc3KBIUCBb7AbyTjjQVEuXfPiZCUEhiP-Rz6lAebUWnFeqTgd0GBJwZH3C6mh6cqWuxBF5jCnXrAat7sRC6qmxLJacMewLOV-7B9qvie85j5fghtZ5FQVe2GA14fMppeRCQmCsnkIGs9IaI8SmaPk7BHr4gUJO0fFQdABCkkWbuFwmsuiwZIqgjBq98zH33w5msasZudgWwjUB8_qQwk4PRHKsEYKPUXZGTR_7O_50IkIRL1LbmcbaAxMFQBWCn8"/>
+</div>
+<div class="flex flex-1 flex-col justify-center">
+<p class="line-clamp-1 text-base font-bold text-slate-900 dark:text-white">Croissant Butter</p>
+<p class="text-sm font-medium text-primary">Rp 15.000</p>
+<p class="text-xs text-slate-400">Stok: 20</p>
+</div>
+<button class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-50 text-slate-600 hover:bg-primary/10 hover:text-primary dark:bg-gray-700 dark:text-slate-300">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+</div>
+<!-- Item 4 -->
+<div class="flex items-center gap-4 rounded-2xl bg-white p-3 shadow-sm transition-all hover:shadow-md dark:bg-gray-800">
+<div class="h-16 w-16 shrink-0 overflow-hidden rounded-xl bg-slate-100" data-alt="Glass of iced lemon tea">
+<img alt="Ice Lemon Tea" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEbMI5tOxxoIYkYz7QYhbuu-zXwplieXSrBmT4q2mrSCLFgx1i7K17uDP6X9z4TOSP2NNIrnh68M0-7VzOA4fB2K5d3_hlN689zdL9QyC5tLErSJbLmYvZxwOs34U37M3FqQr6AL6sYk8hJ1zRtwVedqavg3xE6tie8rqzLYGri2A34TFRlkjnX62759NTApgx0ssG6fsv8rViigDA8kP17sUB7_Q9J2HFOcobdzRxMtoEH8dfc8q8JRmbvGxvAS6Q_Y55Yp35XOM"/>
+</div>
+<div class="flex flex-1 flex-col justify-center">
+<p class="line-clamp-1 text-base font-bold text-slate-900 dark:text-white">Ice Lemon Tea</p>
+<p class="text-sm font-medium text-primary">Rp 12.000</p>
+<p class="text-xs text-slate-400">Stok: 100</p>
+</div>
+<button class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-50 text-slate-600 hover:bg-primary/10 hover:text-primary dark:bg-gray-700 dark:text-slate-300">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+</div>
+<!-- Item 5 -->
+<div class="flex items-center gap-4 rounded-2xl bg-white p-3 shadow-sm transition-all hover:shadow-md dark:bg-gray-800">
+<div class="h-16 w-16 shrink-0 overflow-hidden rounded-xl bg-slate-100" data-alt="Dimsum platter steaming hot">
+<img alt="Dimsum Ayam" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-HFjJ4LKYYOcpWBCH6Enq3pKy_Jve6I_T0jACQQzXR2x3QQg6l0sHFDSmu-WtE2DIsd5HFCMztxDHrbvRCKf64Ekco69JMeUZ37bEB-_TnlXCUh2LtTru5kCWT3ERIoMYGUFDSSe0u8KEJbomgvE9QZgtjV7p7Shd1CE4_VzxLFvnO-mT2hTu8bB0oF4CK5Rd3xZ0O6iz1FKQs4x6o1_tfqFkCnLZo2NMil-vrE056V7jj2s0ITwBDT6iSyxH15dP2eNvdixbh_g"/>
+</div>
+<div class="flex flex-1 flex-col justify-center">
+<p class="line-clamp-1 text-base font-bold text-slate-900 dark:text-white">Dimsum Ayam (4 pcs)</p>
+<p class="text-sm font-medium text-primary">Rp 20.000</p>
+<p class="text-xs text-slate-400">Stok: 8</p>
+</div>
+<button class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-50 text-slate-600 hover:bg-primary/10 hover:text-primary dark:bg-gray-700 dark:text-slate-300">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+</div>
+<div class="h-6 w-full"></div> <!-- Spacer for scrolling -->
+</div>
+</main>
+<!-- Floating Action Button -->
+<div class="absolute bottom-24 right-5 z-30">
+<button class="flex h-14 w-14 items-center justify-center rounded-full bg-primary text-white shadow-lg shadow-blue-500/40 transition-transform active:scale-95">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+</div>
+<!-- Bottom Navigation -->
+<nav class="absolute bottom-0 z-20 w-full border-t border-slate-100 bg-white px-2 pb-5 pt-2 shadow-[0_-5px_10px_rgba(0,0,0,0.02)] dark:border-gray-800 dark:bg-gray-900">
+<div class="flex items-center justify-around">
+<!-- Nav Item: Kasir -->
+<button class="group flex flex-col items-center gap-1 p-2 text-slate-400 hover:text-primary dark:text-slate-500 dark:hover:text-primary">
+<span class="material-symbols-outlined text-2xl group-hover:scale-110 transition-transform">point_of_sale</span>
+<span class="text-[10px] font-medium">Kasir</span>
+</button>
+<!-- Nav Item: Produk (Active) -->
+<button class="flex flex-col items-center gap-1 p-2 text-primary">
+<span class="material-symbols-outlined text-2xl">inventory_2</span>
+<span class="text-[10px] font-medium">Produk</span>
+</button>
+<!-- Nav Item: Riwayat -->
+<button class="group flex flex-col items-center gap-1 p-2 text-slate-400 hover:text-primary dark:text-slate-500 dark:hover:text-primary">
+<span class="material-symbols-outlined text-2xl group-hover:scale-110 transition-transform">receipt_long</span>
+<span class="text-[10px] font-medium">Riwayat</span>
+</button>
+<!-- Nav Item: Pengaturan -->
+<button class="group flex flex-col items-center gap-1 p-2 text-slate-400 hover:text-primary dark:text-slate-500 dark:hover:text-primary">
+<span class="material-symbols-outlined text-2xl group-hover:scale-110 transition-transform">settings</span>
+<span class="text-[10px] font-medium">Lainnya</span>
+</button>
+</div>
+</nav>
+</div>
+</body></html>

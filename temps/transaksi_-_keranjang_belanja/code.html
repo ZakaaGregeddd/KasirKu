@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Transaksi - Keranjang Belanja</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2b8cee",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1c2936",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "sans": ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem", 
+                        "lg": "0.5rem", 
+                        "xl": "0.75rem", 
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom scrollbar hiding for cleaner mobile look */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#111418] dark:text-white h-screen flex flex-col overflow-hidden font-display">
+<!-- Top App Bar -->
+<header class="shrink-0 flex items-center justify-between bg-surface-light dark:bg-surface-dark px-4 py-3 shadow-sm z-20">
+<div class="flex items-center gap-3">
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-background-light dark:hover:bg-gray-700 transition-colors text-[#111418] dark:text-white">
+<span class="material-symbols-outlined" style="font-size: 24px;">arrow_back</span>
+</button>
+<div class="flex flex-col">
+<h1 class="text-lg font-bold leading-tight tracking-tight text-[#111418] dark:text-white">Transaksi #00123</h1>
+<span class="text-xs font-medium text-gray-500 dark:text-gray-400">Kasir: Budi Santoso</span>
+</div>
+</div>
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-red-50 hover:text-red-600 dark:hover:bg-red-900/20 dark:hover:text-red-400 transition-colors text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined" style="font-size: 24px;">delete_outline</span>
+</button>
+</header>
+<!-- Scrollable Content Area: Product List -->
+<main class="flex-1 overflow-y-auto no-scrollbar p-4 flex flex-col gap-3 relative">
+<!-- List Item 1 -->
+<div class="group flex gap-3 bg-surface-light dark:bg-surface-dark p-3 rounded-xl shadow-sm border border-transparent dark:border-gray-800 items-center">
+<div class="shrink-0">
+<div class="bg-center bg-no-repeat bg-cover rounded-lg size-[72px]" data-alt="Iced coffee with milk and palm sugar in a plastic cup" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD4lOSU0PFPnuKMn8wQIQmtIpd1XXOFBuwGMab0a9h700fOomABaqAsL_X0zwfyUGPqWVdRQzOd63-hED0aKX9UVTu699VW0LuaEp6u1cnUiMm_k9SKB8tYV9EHOUyrFpGenl-kMQZcJWiM7FWMfOVEO11UqYr0SIxTuZEm4y43atL-0_pPLBPcBtVhqZvNEv5i1Eg-b4nXDkZulNSVwjk2VRsG4nodPOlTlBorrJslQjfUjZlBA1Xnu_Mnc_UR1VDj5Wf-SO_7HsA");'></div>
+</div>
+<div class="flex flex-1 flex-col justify-center min-w-0">
+<h3 class="text-[#111418] dark:text-white text-base font-semibold leading-tight truncate">Kopi Susu Gula Aren</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium mt-1">Rp 18.000 / cup</p>
+<p class="text-primary text-sm font-bold mt-1">Rp 36.000</p>
+</div>
+<div class="shrink-0 flex flex-col items-end gap-2">
+<div class="flex items-center bg-background-light dark:bg-background-dark rounded-lg p-1">
+<button class="flex size-7 items-center justify-center rounded-md bg-white dark:bg-gray-700 shadow-sm text-[#111418] dark:text-white hover:bg-gray-50 dark:hover:bg-gray-600 active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-size: 16px;">remove</span>
+</button>
+<input class="w-8 p-0 text-center bg-transparent text-sm font-semibold border-none focus:ring-0 text-[#111418] dark:text-white" readonly="" type="number" value="2"/>
+<button class="flex size-7 items-center justify-center rounded-md bg-primary text-white shadow-sm hover:bg-primary/90 active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-size: 16px;">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- List Item 2 -->
+<div class="group flex gap-3 bg-surface-light dark:bg-surface-dark p-3 rounded-xl shadow-sm border border-transparent dark:border-gray-800 items-center">
+<div class="shrink-0">
+<div class="bg-center bg-no-repeat bg-cover rounded-lg size-[72px]" data-alt="Chocolate toast bread on a wooden plate" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAjh4IBLlAo0LuhpLRKnvC-Cgse_MWOXYWigo9EZipPJVQRudQIn0BX5gqIpx6IPpUTOKj1wRhuQNLbiCOFvAb55VZULiNvYci9mOfVujzi7w84LHJ51G4QCjMnyJT11QeYhZg19VNPcLffkkONyAf32euBGAP8vZ_4TPwDfz2RMnJYaHkiSrZuMEJwtllIYvm4baUY3mJ7ffWXoP01zeY3husZqDFLIN2_ey-zNN2wlZB7ScgsLuIc4YEDAxb-u4ah9J6ykSjhImE");'></div>
+</div>
+<div class="flex flex-1 flex-col justify-center min-w-0">
+<h3 class="text-[#111418] dark:text-white text-base font-semibold leading-tight truncate">Roti Bakar Coklat</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium mt-1">Rp 15.000 / porsi</p>
+<p class="text-primary text-sm font-bold mt-1">Rp 15.000</p>
+</div>
+<div class="shrink-0 flex flex-col items-end gap-2">
+<div class="flex items-center bg-background-light dark:bg-background-dark rounded-lg p-1">
+<button class="flex size-7 items-center justify-center rounded-md bg-white dark:bg-gray-700 shadow-sm text-[#111418] dark:text-white hover:bg-gray-50 dark:hover:bg-gray-600 active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-size: 16px;">remove</span>
+</button>
+<input class="w-8 p-0 text-center bg-transparent text-sm font-semibold border-none focus:ring-0 text-[#111418] dark:text-white" readonly="" type="number" value="1"/>
+<button class="flex size-7 items-center justify-center rounded-md bg-primary text-white shadow-sm hover:bg-primary/90 active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-size: 16px;">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- List Item 3 -->
+<div class="group flex gap-3 bg-surface-light dark:bg-surface-dark p-3 rounded-xl shadow-sm border border-transparent dark:border-gray-800 items-center">
+<div class="shrink-0">
+<div class="bg-center bg-no-repeat bg-cover rounded-lg size-[72px]" data-alt="Glass of iced sweet tea with lemon slice" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAT2AVUnvpE9OaODMci7Mk-I2rBEpN10FDldt4Q4ClyOc67XIJDLjkBajGXN3u50sKSvOWRKpcy0s2bSi0EBchL0vcbDgYpZmTSfBTDdxotsVFGmipa9ANFohmS7wVc5fXORvmXn5saWmPFr-Z4LNgZH7qeCPFg2fTZPk5CtO3LItA6hZlFIgxYEl6K466zREpqVicVDzbSX7iVB-Wd5bKVi1KKfSJ11ADJjx6axey5_8PiE-BoUYjefBn6tfKv1JCac4k26QrPWuk");'></div>
+</div>
+<div class="flex flex-1 flex-col justify-center min-w-0">
+<h3 class="text-[#111418] dark:text-white text-base font-semibold leading-tight truncate">Teh Manis Dingin</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium mt-1">Rp 5.000 / gelas</p>
+<p class="text-primary text-sm font-bold mt-1">Rp 15.000</p>
+</div>
+<div class="shrink-0 flex flex-col items-end gap-2">
+<div class="flex items-center bg-background-light dark:bg-background-dark rounded-lg p-1">
+<button class="flex size-7 items-center justify-center rounded-md bg-white dark:bg-gray-700 shadow-sm text-[#111418] dark:text-white hover:bg-gray-50 dark:hover:bg-gray-600 active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-size: 16px;">remove</span>
+</button>
+<input class="w-8 p-0 text-center bg-transparent text-sm font-semibold border-none focus:ring-0 text-[#111418] dark:text-white" readonly="" type="number" value="3"/>
+<button class="flex size-7 items-center justify-center rounded-md bg-primary text-white shadow-sm hover:bg-primary/90 active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-size: 16px;">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Spacer for footer visibility -->
+<div class="h-4 w-full"></div>
+</main>
+<!-- Bottom Action Sheet / Footer -->
+<footer class="shrink-0 bg-surface-light dark:bg-surface-dark border-t border-gray-200 dark:border-gray-800 shadow-[0_-8px_30px_rgba(0,0,0,0.04)] z-20">
+<!-- Quick Actions -->
+<div class="grid grid-cols-2 gap-3 p-4 pb-2">
+<button class="flex items-center justify-center gap-2 h-11 rounded-lg bg-background-light dark:bg-gray-700 text-[#111418] dark:text-white font-semibold text-sm hover:bg-gray-200 dark:hover:bg-gray-600 transition-colors">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">qr_code_scanner</span>
+                Scan Barcode
+            </button>
+<button class="flex items-center justify-center gap-2 h-11 rounded-lg bg-background-light dark:bg-gray-700 text-[#111418] dark:text-white font-semibold text-sm hover:bg-gray-200 dark:hover:bg-gray-600 transition-colors">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">list_alt</span>
+                Pilih Manual
+            </button>
+</div>
+<!-- Divider -->
+<div class="h-px w-full bg-gray-100 dark:bg-gray-800 my-1"></div>
+<!-- Summary & Pay -->
+<div class="p-4 pt-2 pb-6">
+<div class="flex justify-between items-end mb-4">
+<div class="flex flex-col">
+<span class="text-sm font-medium text-gray-500 dark:text-gray-400">Total Item (6)</span>
+<span class="text-2xl font-bold text-[#111418] dark:text-white tracking-tight">Rp 66.000</span>
+</div>
+<div class="text-right">
+<span class="text-xs font-medium text-primary bg-primary/10 px-2 py-1 rounded-md">Termasuk Pajak</span>
+</div>
+</div>
+<button class="w-full flex items-center justify-center gap-2 h-14 rounded-xl bg-primary hover:bg-blue-600 active:scale-[0.98] transition-all text-white font-bold text-lg shadow-lg shadow-blue-500/30">
+<span>Bayar Sekarang</span>
+<span class="material-symbols-outlined" style="font-size: 22px;">arrow_forward</span>
+</button>
+</div>
+</footer>
+</body></html>
